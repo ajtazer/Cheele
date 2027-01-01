@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cheele",
+  "description": "Plugins by Anuj Rawat (@ajtazer)",
+  "owner": {
+    "name": "Anuj Rawat",
+    "email": "ajcoolx619@gmail.com",
+    "url": "https://github.com/ajtazer"
+  },
+  "plugins": [
+    {
+      "name": "cheele",
+      "source": "./",
+      "description": "Claude, but it actually lets you think. One point at a time, zero rushing, and a lazy \"yep\" doesn't count as agreeing to anything. Ends in a clean handoff prompt for Claude Code to go build.",
+      "category": "productivity",
+      "homepage": "https://github.com/ajtazer/Cheele"
+    }
+  ]
+}
