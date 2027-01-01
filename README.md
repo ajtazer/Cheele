@@ -8,7 +8,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add ajtazer/Cheele
-/plugin install cheele@ajtazer
+/plugin install cheele@cheele
 ```
 
 ### Manual (fallback)
