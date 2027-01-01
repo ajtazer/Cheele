@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "cheele",
+  "version": "0.1.0",
+  "description": "Claude, but it actually lets you think. One point at a time, zero rushing, and a lazy \"yep\" doesn't count as agreeing to anything. Ends in a clean handoff prompt for Claude Code to go build.",
+  "author": {
+    "name": "Anuj Rawat",
+    "email": "ajcoolx619@gmail.com",
+    "url": "https://github.com/ajtazer"
+  },
+  "homepage": "https://github.com/ajtazer/Cheele",
+  "repository": "https://github.com/ajtazer/Cheele",
+  "keywords": [
+    "conversational",
+    "thinking",
+    "planning",
+    "prompting",
+    "claude-code"
+  ],
+  "skills": [
+    "./cheele"
+  ]
+}

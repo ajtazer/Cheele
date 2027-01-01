@@ -4,6 +4,15 @@ Claude, but it actually lets you think. One point at a time, zero rushing, and a
 
 ## Install
 
+In Claude Code:
+
+```
+/plugin marketplace add ajtazer/Cheele
+/plugin install cheele@ajtazer
+```
+
+### Manual (fallback)
+
 Paste this into Claude Code and let it cook:
 
 ```
